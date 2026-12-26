@@ -6,6 +6,8 @@ an Adafruit Feather M0 Bluefruit LE.
 
 The companion iPhone app is [tec-controller-ios](https://github.com/emv-dev/tec-controller-ios).
 
+![Control loop: the thermistor's resistance feeds a PI controller on the Feather, which sets the TEC driver current through the DAC; the TEC changes the DMD's temperature, which the thermistor reads. The iPhone app sets the setpoint and gains over Bluetooth LE and shows the live reading](docs/control_loop.png)
+
 ## How it works
 
 - **Sensing:** a thermistor is read on `A1` and converted to resistance.
